@@ -1,0 +1,24 @@
+{
+  "name": "@antonella/date-time-extender",
+  "version": "0.0.1",
+  "description": "Luxon DateTime extender",
+  "homepage": "https://github.com/W74-Tech/date-time-extender#readme",
+  "bugs": {
+    "url": "https://github.com/W74-Tech/date-time-extender/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/W74-Tech/date-time-extender.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/luxon": "^3.7.1",
+    "luxon": "^3.7.2"
+  }
+}
